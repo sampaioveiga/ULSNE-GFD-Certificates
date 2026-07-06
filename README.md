@@ -1,5 +1,10 @@
-GFD-Certificados — Instruções de utilização
-============================================
+# GFD-Certificados
+Aplicação para criação de certificados de participação PDF e envio para e-mail do formando
+
+---
+
+## Instruções de utilização
+
 
 1. REQUISITOS
    - Windows 11 com Microsoft Word instalado (qualquer versao recente do Office).
