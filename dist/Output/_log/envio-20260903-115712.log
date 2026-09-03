@@ -1,0 +1,6 @@
+2026-09-03 11:57:12,183 [INFO] Log iniciado: C:\glintt\sislab\bin\ULSNE-GFD-Certificados\dist\Output\_log\envio-20260903-115712.log
+2026-09-03 11:57:12,233 [DEBUG] SMTP login OK (192.168.1.218:25, none)
+2026-09-03 11:57:12,808 [INFO] [1/4] certificado_participacao - Adélia Castilho.pdf -> enviado para Adélia Castilho <adelia.castilho@ulsne.min-saude.pt>
+2026-09-03 11:57:13,356 [INFO] [2/4] certificado_participacao - Maria de Jesus Lopes.pdf -> enviado para Maria de Jesus <maria.j.lopes@ulsne.min-saude.pt>
+2026-09-03 11:57:13,906 [INFO] [3/4] certificado_participacao - Miguel Veiga.pdf -> enviado para Miguel Sampaio <miguel.veiga@ulsne.min-saude.pt>
+2026-09-03 11:57:14,453 [INFO] [4/4] certificado_participacao - Susana Lombo.pdf -> enviado para Susana Lombo <susana.lombo@ulsne.min-saude.pt>

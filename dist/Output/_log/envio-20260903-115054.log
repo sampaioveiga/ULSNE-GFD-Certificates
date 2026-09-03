@@ -1,0 +1,75 @@
+2026-09-03 11:50:54,470 [INFO] Log iniciado: C:\glintt\sislab\bin\ULSNE-GFD-Certificados\dist\Output\_log\envio-20260903-115054.log
+2026-09-03 11:50:54,845 [DEBUG] SMTP login OK (smtp.office365.com:587, starttls)
+2026-09-03 11:51:00,008 [ERROR] Falha em 'Adélia Castilho': (530, b'5.7.57 Client not authenticated to send mail. [AS4P195CA0032.EURP195.PROD.OUTLOOK.COM 2026-09-03T10:51:00.046Z 08DF094A6A1C12D8]', '')
+Traceback (most recent call last):
+  File "src\gui_envio.py", line 381, in _run_batch
+  File "src\mailer.py", line 81, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 888, in sendmail
+smtplib.SMTPSenderRefused: (530, b'5.7.57 Client not authenticated to send mail. [AS4P195CA0032.EURP195.PROD.OUTLOOK.COM 2026-09-03T10:51:00.046Z 08DF094A6A1C12D8]', '')
+
+2026-09-03 11:51:00,024 [WARNING] SMTP connection lost; reconnecting...
+2026-09-03 11:51:00,344 [DEBUG] SMTP login OK (smtp.office365.com:587, starttls)
+2026-09-03 11:51:05,503 [ERROR] Falha em 'Maria de Jesus': (530, b'5.7.57 Client not authenticated to send mail. [AS4P190CA0015.EURP190.PROD.OUTLOOK.COM 2026-09-03T10:51:05.546Z 08DF098982C13470]', '')
+Traceback (most recent call last):
+  File "src\mailer.py", line 81, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 882, in sendmail
+  File "smtplib.py", line 552, in mail
+  File "smtplib.py", line 385, in putcmd
+  File "smtplib.py", line 372, in send
+smtplib.SMTPServerDisconnected: please run connect() first
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "src\gui_envio.py", line 381, in _run_batch
+  File "src\mailer.py", line 85, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 888, in sendmail
+smtplib.SMTPSenderRefused: (530, b'5.7.57 Client not authenticated to send mail. [AS4P190CA0015.EURP190.PROD.OUTLOOK.COM 2026-09-03T10:51:05.546Z 08DF098982C13470]', '')
+
+2026-09-03 11:51:05,514 [WARNING] SMTP connection lost; reconnecting...
+2026-09-03 11:51:05,909 [DEBUG] SMTP login OK (smtp.office365.com:587, starttls)
+2026-09-03 11:51:11,079 [ERROR] Falha em 'Miguel Sampaio': (530, b'5.7.57 Client not authenticated to send mail. [AM9P250CA0028.EURP250.PROD.OUTLOOK.COM 2026-09-03T10:51:11.101Z 08DF07E76FE4AABA]', '')
+Traceback (most recent call last):
+  File "src\mailer.py", line 81, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 882, in sendmail
+  File "smtplib.py", line 552, in mail
+  File "smtplib.py", line 385, in putcmd
+  File "smtplib.py", line 372, in send
+smtplib.SMTPServerDisconnected: please run connect() first
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "src\gui_envio.py", line 381, in _run_batch
+  File "src\mailer.py", line 85, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 888, in sendmail
+smtplib.SMTPSenderRefused: (530, b'5.7.57 Client not authenticated to send mail. [AM9P250CA0028.EURP250.PROD.OUTLOOK.COM 2026-09-03T10:51:11.101Z 08DF07E76FE4AABA]', '')
+
+2026-09-03 11:51:11,092 [WARNING] SMTP connection lost; reconnecting...
+2026-09-03 11:51:11,421 [DEBUG] SMTP login OK (smtp.office365.com:587, starttls)
+2026-09-03 11:51:16,575 [ERROR] Falha em 'Susana Lombo': (530, b'5.7.57 Client not authenticated to send mail. [AS4P190CA0007.EURP190.PROD.OUTLOOK.COM 2026-09-03T10:51:16.613Z 08DF091F20591658]', '')
+Traceback (most recent call last):
+  File "src\mailer.py", line 81, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 882, in sendmail
+  File "smtplib.py", line 552, in mail
+  File "smtplib.py", line 385, in putcmd
+  File "smtplib.py", line 372, in send
+smtplib.SMTPServerDisconnected: please run connect() first
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "src\gui_envio.py", line 381, in _run_batch
+  File "src\mailer.py", line 85, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 888, in sendmail
+smtplib.SMTPSenderRefused: (530, b'5.7.57 Client not authenticated to send mail. [AS4P190CA0007.EURP190.PROD.OUTLOOK.COM 2026-09-03T10:51:16.613Z 08DF091F20591658]', '')
+
+2026-09-03 11:52:43,664 [WARNING] Sheet 'Sheet1' not found; using 'Folha1'
+2026-09-03 11:52:43,665 [INFO] 4 participante(s) carregado(s) de 'Formandos.xlsx'

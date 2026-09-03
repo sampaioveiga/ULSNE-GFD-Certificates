@@ -1,0 +1,33 @@
+2026-09-03 11:52:45,240 [INFO] Log iniciado: C:\glintt\sislab\bin\ULSNE-GFD-Certificados\dist\Output\_log\envio-20260903-115245.log
+2026-09-03 11:52:45,617 [DEBUG] SMTP login OK (smtp.office365.com:587, starttls)
+2026-09-03 11:52:50,782 [ERROR] Falha em 'Adélia Castilho': (530, b'5.7.57 Client not authenticated to send mail. [AM9P250CA0029.EURP250.PROD.OUTLOOK.COM 2026-09-03T10:52:50.794Z 08DF098962E3BC3B]', '')
+Traceback (most recent call last):
+  File "src\gui_envio.py", line 381, in _run_batch
+  File "src\mailer.py", line 81, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 888, in sendmail
+smtplib.SMTPSenderRefused: (530, b'5.7.57 Client not authenticated to send mail. [AM9P250CA0029.EURP250.PROD.OUTLOOK.COM 2026-09-03T10:52:50.794Z 08DF098962E3BC3B]', '')
+
+2026-09-03 11:52:50,795 [WARNING] SMTP connection lost; reconnecting...
+2026-09-03 11:52:51,169 [DEBUG] SMTP login OK (smtp.office365.com:587, starttls)
+2026-09-03 11:52:56,329 [ERROR] Falha em 'Maria de Jesus': (530, b'5.7.57 Client not authenticated to send mail. [AS8PR04CA0181.eurprd04.prod.outlook.com 2026-09-03T10:52:56.342Z 08DF086FE6AC1A5B]', '')
+Traceback (most recent call last):
+  File "src\mailer.py", line 81, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 882, in sendmail
+  File "smtplib.py", line 552, in mail
+  File "smtplib.py", line 385, in putcmd
+  File "smtplib.py", line 372, in send
+smtplib.SMTPServerDisconnected: please run connect() first
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "src\gui_envio.py", line 381, in _run_batch
+  File "src\mailer.py", line 85, in send
+  File "smtplib.py", line 987, in send_message
+  File "smtplib.py", line 888, in sendmail
+smtplib.SMTPSenderRefused: (530, b'5.7.57 Client not authenticated to send mail. [AS8PR04CA0181.eurprd04.prod.outlook.com 2026-09-03T10:52:56.342Z 08DF086FE6AC1A5B]', '')
+
+2026-09-03 11:52:56,339 [WARNING] SMTP connection lost; reconnecting...
+2026-09-03 11:52:56,698 [DEBUG] SMTP login OK (smtp.office365.com:587, starttls)

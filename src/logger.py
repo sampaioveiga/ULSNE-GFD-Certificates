@@ -7,13 +7,13 @@ from datetime import datetime
 from pathlib import Path
 
 
-def setup_logger(output_dir: Path) -> logging.Logger:
-    """Create a logger that writes to Output/_log/run-YYYYMMDD-HHMMSS.log and stderr."""
+def setup_logger(output_dir: Path, prefix: str = "run") -> logging.Logger:
+    """Create a logger that writes to Output/_log/{prefix}-YYYYMMDD-HHMMSS.log and stderr."""
     log_dir = output_dir / "_log"
     log_dir.mkdir(parents=True, exist_ok=True)
 
     timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-    log_file = log_dir / f"run-{timestamp}.log"
+    log_file = log_dir / f"{prefix}-{timestamp}.log"
 
     logger = logging.getLogger("gfd_certificados")
     logger.setLevel(logging.DEBUG)
